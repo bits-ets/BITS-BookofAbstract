@@ -24,10 +24,7 @@ abstracts = abstracts.fillna(' ')
 def escape_latex(s):
 
     s = s.replace('','')
-    s = s.replace('',"'")
     s = s.replace('\_x000D\_','')
-    s = s.replace('',"--")
-    s = s.replace('',"---")
     s = s.replace('γ',"$\gamma$-ray")
     s = s.replace('β',"$\\beta$-")
     s = s.replace('α',"$\\alpha$-")
@@ -36,9 +33,7 @@ def escape_latex(s):
     s = s.replace('π',"$\pi$")
     s = s.replace('<', "$<$")
     s = s.replace('>', "$>$")
-    s = s.replace('','``').replace('',"''")
     s = s.replace('–', '--').replace('—', '---')
-    s = s.replace('','')
 
     return pylatex.utils.escape_latex( s.strip() )
 
