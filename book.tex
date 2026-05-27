@@ -1,0 +1,276 @@
+\documentclass[10pt,oneside]{book}
+\usepackage[pdftex]{graphicx}
+\usepackage{import}
+\usepackage[a4paper, total={6in, 8in}]{geometry}
+\usepackage{newunicodechar}
+\usepackage{xcolor}
+\usepackage{textgreek}
+\usepackage{pdfpages}
+\definecolor{mycolor2b}{RGB}{113, 150, 204}
+\definecolor{mycolor1b}{RGB}{44, 90, 160}
+\definecolor{mycolor2r}{RGB}{211, 95, 95}
+\usepackage[labelformat=empty]{caption}
+\usepackage[utf8]{inputenc}
+
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks = true,
+    linkcolor = mycolor1b,
+    filecolor = mycolor1b,      
+    urlcolor = mycolor2b,
+    pdftitle = {BITS-abstract-book},
+    pdfpagemode = FullScreen,
+    }
+% end of the added part
+
+\renewcommand{\thesection}{}
+\setcounter{secnumdepth}{-1}
+
+\begin{document}
+\frontmatter
+
+% include pdfs 
+
+\includepdf[pages=-]{pdf/front.pdf}
+\includepdf[pages=-]{pdf/thanks.pdf}
+\includepdf[pages=-]{pdf/sponsors.pdf}
+\includepdf[pages=-]{pdf/committee.pdf}
+\includepdf[pages=-]{pdf/InvitedSpeakers.pdf}
+\includepdf[pages=-]{pdf/program.pdf}
+
+
+{\fontfamily{ptm}\selectfont
+\begin{titlepage}
+\centering
+{\Large XX$^{th}$ Annual Conference of the}\\[0.4cm]
+{\Large Bioinformatics ITalian Society}\\[1cm] 
+{\Huge \textbf{Book of Abstracts}}\\[2cm]
+
+\includegraphics[width=5cm]{AnnualConfereceLogo.png}\\[1.5cm]
+\includegraphics[scale=0.7]{BITSlogo.pdf}\\[1cm]
+
+\thispagestyle{empty}
+\end{titlepage}
+}
+
+%\chapter*{\Large \center XX$^{th}$ Annual Meeting of the \\ Bioinformatics ITalian Society \\ \vspace{1.cm} \Huge Book of Abstracts}
+%\thispagestyle{empty}
+%\begin{center}
+%\includegraphics[width=5cm]{AnnualConfereceLogo.png}
+%\end{center}
+
+%\bigskip
+
+%\begin{center}
+%\includegraphics[scale=0.7]{BITSlogo.pdf}
+%\end{center}
+
+\tableofcontents
+
+\mainmatter
+
+%---------------------- Oral communication abstracts 
+
+\chapter*{\Huge \center Oral Communications}
+\chaptermark{Oral Communications}
+\addcontentsline{toc}{chapter}{Oral Communications}
+\newpage
+
+\section*{{\Large\noindent\bf \textcolor{mycolor1b}{Session: AI, Models and Tools}}}
+\textcolor{mycolor2r}{Chairs:} Mario, Rossi \& Giulia, Bianchi
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+\section*{{\Large\noindent\bf \textcolor{mycolor1b}{Session: AI, Models and Tools}}}
+\textcolor{mycolor2r}{Chairs:} Mario, Rossi \& Giulia, Bianchi
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+
+\section*{{\Large\noindent\bf \textcolor{mycolor1b}{Session: Genomics, Transcriptomics, and Metagenomics}}}
+\textcolor{mycolor2r}{Chairs:} Mario, Rossi \& Giulia, Bianchi
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+\section*{{\Large\noindent\bf \textcolor{mycolor1b}{Session: Translational Bioinformatics: Clinics, agriculture, environment, food}}}
+\textcolor{mycolor2r}{Chairs:} Mario, Rossi \& Giulia, Bianchi
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+
+\section*{{\Large\noindent\bf \textcolor{mycolor1b}{Session: Sustainable bioinformatics: infrastructure, interoperability, and data sharing}}}
+\textcolor{mycolor2r}{Chairs:} Mario, Rossi \& Giulia, Bianchi
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+
+\section*{{\Large\noindent\bf \textcolor{mycolor1b}{Session: Systems Biology and Multi-Omics}}}
+\textcolor{mycolor2r}{Chairs:} Mario, Rossi \& Giulia, Bianchi
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+
+%------------------------ Flash Talks
+
+
+\chapter*{\Huge \center Flash Talks}
+\chaptermark{Flash Talks}
+\addcontentsline{toc}{chapter}{Flash Talks}
+\newpage
+
+\section*{{\Large\noindent\bf \textcolor{mycolor1b}{Session: AI, Models and Tools}}}
+\textcolor{mycolor2r}{Chairs:} Mario, Rossi \& Giulia, Bianchi
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+\section*{{\Large\noindent\bf \textcolor{mycolor1b}{Session: Genomics, Transcriptomics, and Metagenomics}}}
+\textcolor{mycolor2r}{Chairs:} Mario, Rossi \& Giulia, Bianchi
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+\section*{{\Large\noindent\bf \textcolor{mycolor1b}{Session: Translational Bioinformatics: Clinics, agriculture, environment, food}}}
+\textcolor{mycolor2r}{Chairs:} Mario, Rossi \& Giulia, Bianchi
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+\section*{{\Large\noindent\bf \textcolor{mycolor1b}{Session: Sustainable bioinformatics: infrastructure, interoperability, and data sharing}}}
+\textcolor{mycolor2r}{Chairs:} Mario, Rossi \& Giulia, Bianchi
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+\section*{{\Large\noindent\bf \textcolor{mycolor1b}{Session: Systems Biology and Multi-Omics}}}
+\textcolor{mycolor2r}{Chairs:} Mario, Rossi \& Giulia, Bianchi
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+\section*{{\Large\noindent\bf \textcolor{mycolor1b}{Session: Proteins and Proteomics}}}
+\textcolor{mycolor2r}{Chairs:} Mario, Rossi \& Giulia, Bianchi
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+
+%------------------------- Poster abstracts
+
+
+\chapter*{\Huge \center Posters }
+\chaptermark{Posters}
+\addcontentsline{toc}{chapter}{Posters}
+\newpage
+
+\section*{{\noindent\bf \textcolor{mycolor1b}{Session: AI, Models and Tools}}}
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+
+\section*{{\noindent\bf \textcolor{mycolor1b}{Session: Genomics, Transcriptomics, and Metagenomics}}}
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+
+\section*{{\noindent\bf \textcolor{mycolor1b}{Session: Translational Bioinformatics: Clinics, agriculture, environment, food}}}
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+
+\section*{{\noindent\bf \newpage \textcolor{mycolor1b}{Session: Sustainable bioinformatics: infrastructure, interoperability, and data sharing}}}
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+
+\section*{{\noindent\bf \textcolor{mycolor1b}{Session: Systems Biology and Multi-Omics}}}
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+
+\section*{{\noindent\bf \textcolor{mycolor1b}{Session: Proteins and Proteomics}}}
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+
+\section*{{\noindent\bf \textcolor{mycolor1b}{Session: Pharmaceutical and Toxicology}}}
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+
+\section*{{\noindent\bf \textcolor{mycolor1b}{Session: Miscellaneus}}}
+\textcolor{mycolor2r}{\hrule height 1pt}
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+
+%------------------------ Workshop and YOUNG BITS
+
+
+\chapter*{\Huge \center YOUNG BITS, RSG-Italy \& CINI Young InfoLife Symposium}
+\chaptermark{YOUNG BITS, RSG-Italy \& CINI Young InfoLife Symposium}
+\addcontentsline{toc}{chapter}{YOUNG BITS, RSG-Italy \& CINI Young InfoLife Symposium}
+\newpage
+
+\import{abstracts/oral-comm}{000.tex}
+\import{abstracts/oral-comm}{001.tex}
+\import{abstracts/oral-comm}{002.tex}
+
+
+
+\includepdf[pages=-]{final.pdf}
+
+\end{document}
